@@ -14,7 +14,7 @@ When an image is uploaded a few different versions of it are created. At present
 They can be accessed with suffixes as such.
 
     item.images[i].thumb.url
-    item.images[i].small.url 
+    item.images[i].small.url
     item.images[i].medium.url
     item.images[i].url
 
