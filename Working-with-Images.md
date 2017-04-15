@@ -11,6 +11,7 @@ When an image is uploaded a few different versions of it are created. At present
 * small: 100x100
 * medium: 200x200
 * default: 400x400
+
 They can be accessed with suffixes as such:
 
     item.images[i].thumb.url
