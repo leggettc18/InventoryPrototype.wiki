@@ -12,10 +12,12 @@ When an image is uploaded a few different versions of it are created. At present
 * medium: 200x200
 * default: 400x400
 They can be accessed with suffixes as such.
+
     item.images[i].thumb.url    #thumb
     item.images[i].small.url    #small
     item.images[i].medium.url   #medium
     item.images[i].url          #default
+
 The 'default' size is what all images are resized to when they are uploaded, so it does not have a corresponding suffix. If necessary, more versions of the images can be added. in app/uploaders/avatar_uploader.rb
 
 #Displaying Images
