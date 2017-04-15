@@ -19,7 +19,7 @@ They can be accessed with suffixes as such:
     item.images[i].medium.url
     item.images[i].url
 
-The 'default' size is what all images are resized to when they are uploaded, so it does not have a corresponding suffix. If necessary, more versions of the images can be added. in app/uploaders/avatar_uploader.rb
+The 'default' size is what all images are resized to when they are uploaded, so it does not have a corresponding suffix. If necessary, more versions of the images can be added in app/uploaders/avatar_uploader.rb
 
 # Displaying Images
 In a view, images can be displayed as such:
