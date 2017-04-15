@@ -11,7 +11,7 @@ When an image is uploaded a few different versions of it are created. At present
 * small: 100x100
 * medium: 200x200
 * default: 400x400
-They can be accessed with suffixes as such.
+They can be accessed with suffixes as such:
 
     item.images[i].thumb.url
     item.images[i].small.url
@@ -20,12 +20,15 @@ They can be accessed with suffixes as such.
 
 The 'default' size is what all images are resized to when they are uploaded, so it does not have a corresponding suffix. If necessary, more versions of the images can be added. in app/uploaders/avatar_uploader.rb
 
-#Displaying Images
+# Displaying Images
 In a view, images can be displayed as such:
+
     = image_tag item.images[i].url
+
 Of course the appropriate version suffix can be added if a different version is desired.
 
-#Iterating Through Images
+# Iterating Through Images
 The images array in each individual item model responds to the `each` iterator. This allows you to write code like this to display all images that are attached to a particular item.
+
     - item.images.each do |image|
       = image_tag(image.small.url)
